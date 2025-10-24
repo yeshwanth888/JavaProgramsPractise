@@ -406,9 +406,9 @@ class AgeValidator {
     public void checkAge(int age) throws Exception {
         if (age < 18) {
             // actually throwing an exception object
-            throw new Exception("❌ Age must be at least 18 to vote!");
+            throw new Exception(" Age must be at least 18 to vote!");
         } else {
-            System.out.println("✅ You are eligible to vote.");
+            System.out.println("You are eligible to vote.");
         }
     }
 }
@@ -425,8 +425,6 @@ public class Demo {
     }
 }
 
-✅ Output
-Caught Exception: ❌ Age must be at least 18 to vote!
 
 // Another Example
 class Test {
@@ -1270,7 +1268,6 @@ public class LambdaExample {
 }
 
 // Stream Api 
-
 public class StreamExample {
     public static void main(String[] args) {
 
@@ -1282,7 +1279,7 @@ public class StreamExample {
         System.out.println("Filtered (n > 25): " + filtered);
 
         List<Integer> doubled = numbers.stream()
-                                       .map(n -> n * 2)
+                                       .map(n -> n*2)
                                        .collect(Collectors.toList());
         System.out.println("Doubled values: " + doubled);
 
